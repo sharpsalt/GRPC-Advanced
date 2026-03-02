@@ -1,0 +1,21 @@
+1) Initialize node project 
+    npm init -y 
+
+2) Initialize typescript
+    npm tsc --init 
+
+3) Add dependencies
+    npm i @grpc/grpc-js @grpc/proto-loader
+
+4) Initialize protobufs
+    npm i protobufsjs
+
+
+
+
+
+
+
+
+
+
