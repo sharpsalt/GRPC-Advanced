@@ -72,6 +72,23 @@ server.bindAsync('0.0.0.0:50051', grpc.ServerCredentials.createInsecure(),()=>{
 });
 
 
+//We can actually do autogeneration of code in typescripts 
+/**
+ * ./node_modules/.bin/proto-loader-gen-types \
+  --longs=String \
+  --enums=String \
+  --defaults \
+  --oneofs \
+  --grpcLib=@grpc/grpc-js \
+  --outDir=src/proto \
+  proto/your_file.proto
+
+  Run this in your terminal and it will autogenerate code from your Protocl Buffers like on the other hand you have your interface kinf of structure in yourfile.proto
+  so that .proto file basic implementation would be created by runnign that ocde in terminala nd that is actually helpful 
+
+
+  and like i have done it seperately but we can use handlers to club them together so keep in mind about it always
+ */
 
 
 
